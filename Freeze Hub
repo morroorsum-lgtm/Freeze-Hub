@@ -1,3 +1,3 @@
 task.spawn(function()
-   loadstring(game:HttpGet("https://skama.net/mrr_bfcaca6fcdb444ed9dfdc9fc27a1f38a "))()
+   loadstring(game:HttpGet(https://pastebin.com/raw/S0YCvPmT"))()
 end)
